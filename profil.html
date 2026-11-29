@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rayane Web Studio — Profil</title>
+<meta name="description" content="Page Profil Rayane Web Studio : bannière dynamique, publications, abonnements et abonnés." />
+<meta property="og:title" content="Rayane Web Studio — Profil" />
+<meta property="og:description" content="Page Profil Rayane Web Studio : bannière dynamique, publications, abonnements et abonnés." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet" />
+<style>:root{--bg:#e2dfdf;--grey:#b4b4b4;--line:#b4b4b4;--line-soft:#b4b4b499;--pill:#c9c8c8;--card:#cac2c2;--banner:#5f5f5f;--ink:#000;--rail:80px;--panel:188px;--left:112px;--right:44px;--ease:cubic-bezier(.22,1,.36,1)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--bg);min-height:100vh;color:var(--ink);margin:0;font-family:DM Sans,system-ui,sans-serif}a{color:inherit;text-decoration:none}button,input{font-family:inherit}a:focus-visible,button:focus-visible,input:focus-visible,[tabindex="0"]:focus-visible{outline:2px solid var(--ink);outline-offset:2px}[hidden]{display:none!important}svg.i{fill:none;width:100%;height:100%;stroke:var(--ink);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}.rail-home{z-index:32;width:var(--rail);height:56px;transition:width .45s var(--ease);justify-content:center;align-items:center;display:flex;position:fixed;top:24px;left:0}body.menu-open .rail-home{width:var(--panel)}.rail-home a{background:var(--ink);color:#fff;letter-spacing:.03em;width:40px;height:40px;transition:transform .2s var(--ease);border-radius:50%;place-items:center;font-size:12px;font-weight:700;display:grid}.rail-home a:hover{transform:scale(1.06)}.rail-line{z-index:31;left:calc(var(--rail) - 3px);background:var(--line);pointer-events:none;width:3px;transition:left .45s var(--ease);position:fixed;top:106px;bottom:0}body.menu-open .rail-line{left:calc(var(--panel) - 3px)}.rail{z-index:30;width:var(--rail);position:fixed;top:106px;left:0}.rail-panel{width:calc(var(--rail) - 3px);pointer-events:none;transition:width .45s var(--ease),background-color 0s linear .45s;padding:23px 0 10px;overflow:hidden}.rail-panel a[data-direct=true]{pointer-events:auto}.rail.open .rail-panel{width:var(--panel);background-color:var(--bg);pointer-events:auto;transition-delay:0s}.rail a{height:40px;padding-left:calc((var(--rail) - 3px - 26px) / 2);white-space:nowrap;align-items:center;gap:12px;display:flex}.rail a .ic{width:26px;height:26px;transition:transform .35s var(--ease);flex:none}.rail a:hover .ic,.rail a:focus-visible .ic,.rail a[aria-current=page] .ic{transform:scale(1.08)}.rail a span:not(.ic){opacity:0;transition:opacity .2s ease,transform .3s var(--ease);font-size:16px;font-weight:500;transform:translate(-12px)}.rail.open a span:not(.ic){opacity:1;transition:opacity .35s ease calc(var(--i)*45ms + .12s),transform .45s var(--ease) calc(var(--i)*45ms + .12s);transform:none}main{margin:0 var(--right) 0 var(--left);transition:margin-left .45s var(--ease);padding:18px 0 84px}body.menu-open main{margin-left:max(var(--left),calc(var(--panel) + 8px))}.profile-cover-section{background:var(--banner);width:100%;height:clamp(142px,16.5vw,192px);transition:height .6s var(--ease),border-radius .45s var(--ease);animation:coverEntrance .75s var(--ease) both;border-radius:10px 10px 14px 14px;position:relative;overflow:hidden}.profile-cover-section[data-expanded=true]{border-radius:14px;height:clamp(360px,60vh,560px)}.profile-cover-img{object-fit:cover;width:100%;height:100%;transition:filter .55s var(--ease),opacity .55s var(--ease);display:block;position:absolute;inset:0}.profile-cover-scrim{pointer-events:none;transition:opacity .55s var(--ease);background:linear-gradient(90deg,#525256c7 0%,#58585cb8 100%);position:absolute;inset:0}.profile-cover-section[data-expanded=true] .profile-cover-scrim{opacity:0}.profile-cover-aura{pointer-events:none;opacity:0;animation:bannerAuraSweep 2.4s var(--ease) .15s forwards;background:linear-gradient(90deg,#5f5f5f00 0%,#7073eb7a 56%,#8e8cfcd1 100%);transition:opacity .45s;position:absolute;inset:0;transform:translate(-28%)}.profile-cover-section[data-expanded=true] .profile-cover-aura{animation:none;opacity:0!important}.cover-reveal-btn{z-index:5;background:var(--grey);width:38px;height:38px;color:var(--ink);cursor:pointer;transition:transform .22s var(--ease),background-color .2s ease;border:2px solid #ffffff8c;border-radius:50%;place-items:center;display:grid;position:absolute;top:16px;right:18px;box-shadow:0 4px 12px #0000002e}.cover-reveal-btn:hover{background:#c7c7c7;transform:scale(1.08)}.cover-reveal-btn svg{fill:none;stroke:currentColor;stroke-width:1.9px;stroke-linecap:round;stroke-linejoin:round;width:18px;height:18px}.profile-cover-section[data-expanded=true] .cover-reveal-btn{background:#d6d4d4;border-color:#fff}.profile-identity{z-index:4;text-align:left;animation:blockSlideUp .7s var(--ease) .1s both;justify-content:flex-start;align-items:flex-end;gap:16px;margin-top:-44px;padding:0 0 12px;display:flex;position:relative}.profile-avatar-box{background:var(--grey);border:4px solid var(--bg);border-radius:50%;flex:none;width:106px;height:106px;position:relative;overflow:hidden}.profile-avatar-box img{object-fit:cover;width:100%;height:100%;display:block}.profile-name-wrap{text-align:left;flex-direction:column;flex:auto;justify-content:flex-end;align-items:flex-start;gap:4px;min-width:0;padding-top:48px;display:flex}.profile-name-line{justify-content:flex-start;align-items:center;gap:14px;width:100%;display:flex}.profile-name-pill{background:var(--pill);text-align:left;white-space:nowrap;text-overflow:ellipsis;border-radius:10px;align-items:center;gap:7px;min-width:168px;max-width:100%;height:34px;padding:0 16px;font-size:15px;font-weight:500;display:inline-flex;overflow:hidden}.verified-badge{color:#fff;background:#1d4ed8;border-radius:50%;flex:none;justify-content:center;align-items:center;width:18px;height:18px;font-size:11px;font-weight:700;display:inline-flex}.profile-name-rule{background:var(--line);flex:auto;min-width:24px;height:2px}.profile-handle{color:#000000a3;text-align:left;padding-left:2px;font-size:12.5px}.profile-stats-row{text-align:left;animation:blockSlideUp .7s var(--ease) .18s both;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 18px;margin-top:8px;padding-bottom:10px;display:flex}.stats-left{flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:10px;display:flex}.stat-pill{height:30px;color:var(--ink);cursor:pointer;background:0 0;border:1.5px solid #2b2b2b;border-radius:7px;justify-content:flex-start;align-items:center;padding:0 13px;font-size:13.5px;font-weight:500;transition:background-color .16s,color .16s,border-color .16s;display:inline-flex}.stat-pill:hover{background:#0000000f}.stat-pill.is-active{background:#00000014;border-color:#000;font-weight:700}.actions-right{justify-content:flex-end;align-items:center;gap:6px;margin-left:auto;display:flex}.action-icon-btn{width:36px;height:32px;color:var(--ink);cursor:pointer;transition:background-color .16s ease,transform .16s var(--ease),border-color .16s ease;background:0 0;border:1.5px solid #2b2b2b;border-radius:6px;place-items:center;padding:4px;display:grid}.action-icon-btn:hover,.action-icon-btn:focus-visible{background:#ffffff8c;border-color:#000;transform:translateY(-1px)}.action-icon-btn svg{fill:none;stroke:currentColor;stroke-width:1.6px;stroke-linecap:round;stroke-linejoin:round;width:20px;height:20px}.action-hover-label{color:var(--ink);white-space:nowrap;opacity:0;max-width:0;transition:max-width .28s var(--ease),opacity .22s ease,margin-right .22s ease;align-items:center;margin-right:0;font-size:13.5px;font-weight:700;display:inline-flex;overflow:hidden}.action-hover-label.visible{opacity:1;max-width:220px;margin-right:8px}.profile-tabs-line{background:var(--line);width:100%;height:2px;margin:2px 0 12px;position:relative}.tabs-active-indicator{width:64px;height:4px;transition:transform .38s var(--ease),width .38s var(--ease);background:#000;border-radius:999px;position:absolute;top:-1px;left:0}.pub-toggle-row{animation:blockSlideUp .7s var(--ease) .24s both;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;display:flex}.pub-toggle-btn{height:34px;color:var(--ink);cursor:pointer;background:0 0;border:1.5px solid #2b2b2b;border-radius:6px;align-items:center;gap:8px;padding:0 12px;transition:background-color .16s,border-color .16s;display:inline-flex}.pub-toggle-btn:hover{background:#0000000f}.pub-toggle-btn.is-active{background:#00000012;border-color:#000}.pub-toggle-btn svg{width:28px;height:18px;display:block}.profile-toast{color:#fff;background:#14532d;border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:700}.profile-lower-zone{animation:blockSlideUp .7s var(--ease) .3s both}.posts-feed{flex-direction:column;gap:18px;display:flex}.post-item{animation:blockSlideUp .55s var(--ease) calc(var(--stagger,0) * 70ms) both}.post-head{align-items:center;gap:8px;display:flex}.post-av{background:var(--grey);border-radius:50%;flex:none;width:30px;height:30px;overflow:hidden}.post-av img{object-fit:cover;width:100%;height:100%;display:block}.post-author-pill{background:var(--pill);border-radius:12px;padding:3px 13px;font-size:13.5px;font-weight:500}.post-time{font-variant-numeric:tabular-nums;color:#0000009e;font-size:11px}.post-card{background:var(--card);border-radius:12px;margin:10px 0 0 32px;padding:14px}.post-canvas{border-radius:8px;width:100%;height:clamp(150px,18vw,220px);position:relative;overflow:hidden;container-type:inline-size}.post-canvas-bg{object-fit:cover;width:100%;height:100%;display:block;position:absolute;inset:0}.post-el{z-index:2;align-items:center;display:flex;position:absolute}.post-el-text.is-editorial{font-family:Playfair Display,Georgia,serif;font-style:italic;font-weight:500}.post-el-text.is-sans{font-weight:700}.post-el-text{font-size:clamp(13px,calc(var(--fs,18) * .085cqw),calc(var(--fs,18) * 1px));word-break:break-word;line-height:1.2}.post-el-img{object-fit:contain;border-radius:6px;width:100%;height:100%;display:block}.post-actions{border-top:1px solid #0000001a;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;padding-top:10px;display:flex}.act-btn{height:30px;color:var(--ink);cursor:pointer;background:#ffffffc7;border:1px solid #00000024;border-radius:999px;align-items:center;gap:6px;padding:0 12px;font-size:12px;font-weight:600;display:inline-flex}.act-btn:hover{background:#fff}.act-btn svg{fill:none;stroke:currentColor;stroke-width:1.9px;stroke-linecap:round;stroke-linejoin:round;width:14px;height:14px}.act-btn.is-liked{color:#b91c1c;background:#fee2e2;border-color:#fca5a5}.act-btn.is-liked svg{fill:#dc2626;stroke:#dc2626}.share-toast{color:#14532d;background:#dcfce7;border-radius:999px;padding:3px 9px;font-size:11.5px;font-weight:600}.comments-box{border-top:1px solid #00000014;flex-direction:column;gap:8px;margin-top:10px;padding-top:10px;display:flex}.comment-item{background:#ffffffa6;border-radius:8px;gap:8px;padding:6px 10px;font-size:12.5px;display:flex}.comment-author{font-weight:700}.comment-form{gap:8px;display:flex}.comment-form input{background:#fff;border:1px solid #0000002e;border-radius:999px;flex:1;min-width:0;height:32px;padding:0 12px;font-size:12.5px}.comment-form button{color:#fff;cursor:pointer;background:#000;border:0;border-radius:999px;height:32px;padding:0 14px;font-size:12px;font-weight:700}.network-shell{align-items:flex-start;gap:24px;padding-top:6px;display:flex}.network-list.is-two-col{grid-template-columns:repeat(2,minmax(200px,280px));gap:12px 24px;display:grid}.network-list.is-single-col{border-right:2px solid var(--line);flex-direction:column;flex:0 0 230px;gap:10px;max-height:460px;padding-right:20px;display:flex;overflow-y:auto}.network-user-item{cursor:pointer;text-align:left;width:100%;transition:transform .16s var(--ease);background:0 0;border:0;border-radius:999px;align-items:center;gap:10px;padding:4px;display:flex}.network-user-item:hover{transform:translate(2px)}.network-user-av{background:var(--grey);border-radius:50%;flex:none;width:28px;height:28px;overflow:hidden}.network-user-av img{object-fit:cover;width:100%;height:100%;display:block}.network-user-pill{background:var(--pill);min-width:0;height:24px;color:var(--ink);white-space:nowrap;text-overflow:ellipsis;border-radius:999px;flex:auto;align-items:center;padding:0 12px;font-size:13px;font-weight:500;transition:background-color .16s,color .16s;display:flex;overflow:hidden}.network-user-item:hover .network-user-pill{background:#b8b7b7}.network-user-item.is-selected .network-user-pill{color:#fff;background:#000}.user-preview-card{text-align:left;min-width:0;max-width:560px;animation:blockSlideUp .35s var(--ease) both;flex:auto}.preview-banner{background:var(--banner);border-radius:10px;width:100%;height:88px;position:relative}.preview-close-btn{color:#000;cursor:pointer;background:#ffffffd9;border:0;border-radius:50%;width:28px;height:28px;font-weight:700;position:absolute;top:10px;right:10px}.preview-identity{z-index:2;justify-content:flex-start;align-items:flex-end;gap:12px;margin-top:-26px;padding:0 14px;display:flex;position:relative}.preview-av{border:3px solid var(--bg);background:var(--grey);border-radius:50%;flex:none;width:58px;height:58px;overflow:hidden}.preview-av img{object-fit:cover;width:100%;height:100%;display:block}.preview-name-pill{background:var(--pill);border-radius:10px;align-items:center;gap:6px;height:28px;padding:0 14px;font-size:13.5px;font-weight:700;display:inline-flex}.mini-verified{color:#fff;background:#1d4ed8;border-radius:50%;justify-content:center;align-items:center;width:15px;height:15px;font-size:10px;display:inline-flex}.preview-info-box{background:var(--pill);text-align:left;border-radius:12px;flex-direction:column;align-items:flex-start;gap:8px;margin-top:14px;padding:18px 20px;display:flex}.preview-info-heading{letter-spacing:.04em;text-transform:uppercase;font-size:13px;font-weight:700}.preview-info-row{color:#000000d1;font-size:13.5px}.preview-info-actions{flex-wrap:wrap;gap:10px;margin-top:8px;display:flex}.preview-btn{height:34px;color:var(--ink);cursor:pointer;background:#fff;border:1.5px solid #00000038;border-radius:999px;justify-content:center;align-items:center;padding:0 16px;font-size:13px;font-weight:700;display:inline-flex}.preview-btn.is-primary{color:#fff;background:#000;border-color:#000}.preview-btn.is-following{background:var(--card);color:#000}.modal-backdrop{z-index:70;background:#00000073;place-items:center;padding:20px;display:grid;position:fixed;inset:0;overflow-y:auto}.modal-card{border:1.5px solid var(--line);text-align:left;background:#ebe9e9;border-radius:16px;flex-direction:column;gap:16px;width:min(620px,100%);padding:22px;display:flex;box-shadow:0 20px 44px #0000002e}.modal-head{justify-content:space-between;align-items:center;gap:12px;display:flex}.modal-head h2{margin:0;font-size:18px;font-weight:700}.modal-close{background:var(--pill);cursor:pointer;border:0;border-radius:50%;width:32px;height:32px;font-weight:700}.field-label{text-transform:uppercase;letter-spacing:.03em;margin-bottom:6px;font-size:12.5px;font-weight:700;display:block}.text-input{width:100%;height:40px;color:var(--ink);background:#fff;border:1.5px solid #0000002e;border-radius:10px;padding:0 14px;font-size:14px}.reposition-grid{grid-template-columns:190px 1fr;align-items:start;gap:18px;display:grid}.reposition-block{flex-direction:column;align-items:flex-start;gap:8px;display:flex}.reposition-stage{background:var(--grey);cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none;border:2px dashed #00000059;place-items:center;display:grid;position:relative;overflow:hidden}.reposition-stage.is-dragging{cursor:grabbing;border-style:solid;border-color:#000}.reposition-stage.is-avatar{border-radius:50%;width:156px;height:156px}.reposition-stage.is-cover{border-radius:10px;width:100%;height:156px}.reposition-stage img{object-fit:cover;pointer-events:none;width:100%;height:100%;position:absolute;inset:0}.reposition-hint{z-index:2;color:#fff;pointer-events:none;background:#0000009e;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:600;position:relative}.reposition-controls{flex-wrap:wrap;align-items:center;gap:8px;width:100%;display:flex}.small-btn{height:30px;color:var(--ink);cursor:pointer;background:#fff;border:1.5px solid #0003;border-radius:999px;padding:0 12px;font-size:12px;font-weight:700}.small-btn:hover{background:#f7f7f7}.zoom-row{align-items:center;gap:8px;width:100%;font-size:12px;display:flex}.zoom-row input[type=range]{flex:1}.coords-note{color:#000000a3;font-variant-numeric:tabular-nums;font-size:11.5px}.modal-actions{justify-content:flex-end;gap:10px;padding-top:6px;display:flex}.btn-primary{color:#fff;cursor:pointer;background:#000;border:0;border-radius:999px;height:38px;padding:0 18px;font-size:13.5px;font-weight:700}.btn-secondary{height:38px;color:var(--ink);cursor:pointer;background:#fff;border:1.5px solid #0003;border-radius:999px;padding:0 16px;font-size:13.5px;font-weight:600}@keyframes coverEntrance{0%{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}@keyframes bannerAuraSweep{0%{opacity:0;transform:translate(-35%)}35%{opacity:1}to{opacity:1;transform:translate(0)}}@keyframes blockSlideUp{0%{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@media (width<=760px){:root{--rail:56px;--left:72px;--right:16px;--panel:176px}.rail-home{height:48px;top:16px}.rail-home a{width:34px;height:34px;font-size:11px}.rail,.rail-line{top:78px}.rail a .ic{width:24px;height:24px}.rail a{padding-left:calc((var(--rail) - 3px - 24px) / 2)}.profile-avatar-box{width:80px;height:80px}.profile-identity{margin-top:-32px}.profile-name-wrap{padding-top:34px}.profile-name-pill{min-width:120px}.actions-right{margin-left:0}.action-hover-label.visible{max-width:160px;font-size:12px}.post-card{margin-left:0}.network-shell{flex-direction:column}.network-list.is-two-col{grid-template-columns:1fr;width:100%}.network-list.is-single-col{border-right:0;border-bottom:2px solid var(--line);flex:none;width:100%;max-height:200px;padding-bottom:14px;padding-right:0}.user-preview-card{width:100%}.reposition-grid{grid-template-columns:1fr}}@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation-duration:.01ms!important}}</style>
+  <script type="module" crossorigin src="/assets/profil-DB-cuNDO.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/firebase-client-DxWiqd__.js">
+  <link rel="modulepreload" crossorigin href="/assets/profile-logic-Zg8y8Cim.js">
+  <link rel="modulepreload" crossorigin href="/assets/extensions-store-COSt-BRI.js">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3.2"/><path d="M5.8 19.3c1.3-2.6 3.6-3.8 6.2-3.8s4.9 1.2 6.2 3.8"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.3A8 8 0 1 1 20.5 11.5z"/><path d="M8.5 11.5h.01M12.5 11.5h.01M16.5 11.5h.01"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-mega" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/><path d="M22 3.5l-1.5 1M22 8.5l-1.5-.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m21 21-5.6-5.6" stroke-width="2.2"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 8v8M8 12h8"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+  <symbol id="i-comment" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/></symbol>
+  <symbol id="i-cloud-dl" viewBox="0 0 24 24">
+    <path d="M6.5 18.5h11a4.2 4.2 0 0 0 .8-8.3A5.8 5.8 0 0 0 7 8.4a4.5 4.5 0 0 0-.5 10.1z" fill="#1d85b8" stroke="#156791" stroke-width="1.2"/>
+    <path d="M12 10.5v5.8M9.5 14l2.5 2.5 2.5-2.5" stroke="#ffffff" stroke-width="2"/>
+  </symbol>
+  <symbol id="i-session" viewBox="0 0 24 24">
+    <rect x="3" y="5" width="16" height="11" rx="1.6"/>
+    <path d="M1.5 18.5h19"/>
+    <circle cx="18.5" cy="12.5" r="3.2" fill="#e2dfdf"/>
+    <path d="M18.5 11.4a1 1 0 1 0 0 .01M16.8 14.3c.4-.8 1-.1 1.7-.1s1.3-.7 1.7.1"/>
+  </symbol>
+</svg>
+
+<div class="rail-home">
+  <a href="index.html" aria-label="Retour à l’accueil Rayane Web Studio" title="Accueil">RWS</a>
+</div>
+
+<div class="rail-line" aria-hidden="true"></div>
+<nav class="rail" id="rail" aria-label="Fonctionnalités">
+<div class="rail-panel">
+  <a href="profil.html" id="rail-profile" data-direct="true" aria-current="page" style="--i:0"><span class="ic"><svg class="i"><use href="#i-user"/></svg></span><span>Profil</span></a>
+  <a href="messages.html" data-direct="true" style="--i:1"><span class="ic"><svg class="i"><use href="#i-chat"/></svg></span><span>Messages</span></a>
+  <a href="parrametre.html" data-direct="true" style="--i:2"><span class="ic"><svg class="i"><use href="#i-gear"/></svg></span><span>Paramètres</span></a>
+  <a href="annonces.html" data-direct="true" style="--i:3"><span class="ic"><svg class="i"><use href="#i-mega"/></svg></span><span>Annonces</span></a>
+  <a href="recherche.html" data-direct="true" style="--i:4"><span class="ic"><svg class="i"><use href="#i-search"/></svg></span><span>Recherche</span></a>
+  <a href="publications.html" data-direct="true" style="--i:5" title="Ajouter une publication" aria-label="Ajouter une publication"><span class="ic"><svg class="i"><use href="#i-plus"/></svg></span><span>Publier</span></a>
+  <a href="extensions.html" data-direct="true" style="--i:6" title="Extensions &amp; Téléchargements" aria-label="Extensions"><span class="ic"><svg class="i"><use href="#i-cloud-dl"/></svg></span><span>Extensions</span></a>
+  <a href="session-interactive.html" data-direct="true" style="--i:7" title="Session Interactive" aria-label="Session Interactive"><span class="ic"><svg class="i"><use href="#i-session"/></svg></span><span>Session Interactive</span></a>
+</div>
+</nav>
+
+<main>
+  <!-- Bannière de couverture + bouton circulaire gris de dévoilement -->
+  <section class="profile-cover-section" id="profile-cover-section" data-expanded="false" aria-label="Photo de couverture">
+    <img class="profile-cover-img" id="profile-cover-img" src="/assets/studio_cover_banner_1795904340242-Cak3T5lC.jpg" alt="Photo de couverture du profil" />
+    <div class="profile-cover-scrim" aria-hidden="true"></div>
+    <div class="profile-cover-aura" aria-hidden="true"></div>
+    <button type="button" class="cover-reveal-btn" id="cover-reveal-btn" aria-expanded="false" aria-label="Voir la photo de couverture" title="Voir la couverture">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/>
+        <circle cx="12" cy="12" r="2.8"/>
+      </svg>
+    </button>
+  </section>
+
+  <!-- Informations personnelles alignées à gauche (sans bio, ni site web, ni localisation) -->
+  <section class="profile-identity" aria-label="Identité du profil">
+    <div class="profile-avatar-box" id="profile-avatar-box"></div>
+    <div class="profile-name-wrap">
+      <div class="profile-name-line">
+        <div class="profile-name-pill">
+          <span id="profile-name-text">User name</span>
+          <span class="verified-badge" id="profile-verified-badge" hidden title="Profil certifié">✓</span>
+        </div>
+        <span class="profile-name-rule" aria-hidden="true"></span>
+      </div>
+      <div class="profile-handle" id="profile-handle">@rayanestudio · Créateur Rayane Web Studio</div>
+    </div>
+  </section>
+
+  <!-- Compteurs à gauche + Boutons d'action à droite avec libellés au survol -->
+  <section class="profile-stats-row" aria-label="Statistiques et actions">
+    <div class="stats-left">
+      <button type="button" class="stat-pill" id="tab-abonnements" aria-pressed="false">
+        <span id="count-abonnements">100 abonnements</span>
+      </button>
+      <button type="button" class="stat-pill" id="tab-abonnes" aria-pressed="false">
+        <span id="count-abonnes">10 abonné</span>
+      </button>
+    </div>
+
+    <div class="actions-right">
+      <span class="action-hover-label" id="action-hover-label" aria-live="polite"></span>
+      <button type="button" class="action-icon-btn" id="btn-action-edit" data-profile-action="edit" aria-label="Editer le profil">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="9" cy="8" r="3.5"/>
+          <path d="M3 19c.8-3 3.2-4.5 6-4.5"/>
+          <path d="M14.5 18.5 19.8 13.2a1.4 1.4 0 0 1 2 2l-5.3 5.3-2.5.5.5-2.5z"/>
+        </svg>
+      </button>
+      <button type="button" class="action-icon-btn" id="btn-action-certify" data-profile-action="certify" aria-label="Obtenir le certification">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="9.5" r="5.5"/>
+          <path d="m9.5 9.5 1.8 1.8 3.2-3.4"/>
+          <path d="M9 14.5 7.5 21l4.5-2 4.5 2-1.5-6.5"/>
+        </svg>
+      </button>
+      <button type="button" class="action-icon-btn" id="btn-action-share" data-profile-action="share" aria-label="Partager Le profil">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="4" y="8" width="12" height="12" rx="2.5"/>
+          <path d="M12 12c0-4 3-6.5 8-6.5"/>
+          <path d="m17 2.5 3.5 3L17 8.5"/>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- Barre de séparation avec indicateur noir actif -->
+  <div class="profile-tabs-line" id="profile-tabs-line" aria-hidden="true">
+    <div class="tabs-active-indicator" id="tabs-active-indicator"></div>
+  </div>
+
+  <!-- Bouton Publications (état par défaut) + notifications -->
+  <div class="pub-toggle-row">
+    <button type="button" class="pub-toggle-btn is-active" id="tab-publications" aria-pressed="true" aria-label="Afficher les publications">
+      <svg viewBox="0 0 36 20" aria-hidden="true">
+        <rect x="2" y="4" width="8" height="12" rx="1.2" fill="#000"/>
+        <line x1="13" y1="6" x2="34" y2="6" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+        <line x1="13" y1="10" x2="34" y2="10" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+        <line x1="13" y1="14" x2="29" y2="14" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <span class="profile-toast" id="profile-toast" role="status" hidden></span>
+  </div>
+
+  <!-- Contenu dynamique : Publications OU Liste 2 colonnes + Aperçu utilisateur -->
+  <section class="profile-lower-zone" id="profile-lower-zone" aria-label="Publications et réseau"></section>
+</main>
+
+<!-- Modale Éditer le profil avec déplacement/repositionnement libre d'image -->
+<div class="modal-backdrop" id="edit-modal" hidden role="dialog" aria-modal="true" aria-labelledby="edit-modal-title">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h2 id="edit-modal-title">Éditer le profil</h2>
+      <button type="button" class="modal-close" id="edit-close-btn" aria-label="Fermer">✕</button>
+    </div>
+
+    <form id="edit-profile-form">
+      <div style="margin-bottom:14px">
+        <label class="field-label" for="edit-name-input">Nom d’utilisateur</label>
+        <input class="text-input" id="edit-name-input" type="text" maxlength="60" required />
+      </div>
+
+      <div class="reposition-grid">
+        <div class="reposition-block">
+          <span class="field-label">Photo de profil</span>
+          <div class="reposition-stage is-avatar" id="avatar-reposition-stage" tabindex="0" aria-label="Zone de repositionnement de la photo de profil. Glissez ou utilisez les flèches.">
+            <img id="avatar-reposition-img" alt="Aperçu photo de profil" hidden />
+            <span class="reposition-hint">Glisser pour placer</span>
+          </div>
+          <div class="reposition-controls">
+            <input type="file" id="edit-avatar-file" accept="image/*" hidden />
+            <button type="button" class="small-btn" id="edit-avatar-upload-btn">Importer</button>
+            <button type="button" class="small-btn" id="edit-avatar-preset-btn">Modèle</button>
+            <button type="button" class="small-btn" id="avatar-reset-pos-btn">Centrer</button>
+          </div>
+          <label class="zoom-row">
+            <span>Zoom</span>
+            <input type="range" id="avatar-zoom-input" min="1" max="2.4" step="0.05" value="1" />
+          </label>
+          <span class="coords-note" id="avatar-coords-label">Position : 50% · 50%</span>
+        </div>
+
+        <div class="reposition-block">
+          <span class="field-label">Photo de couverture (bannière)</span>
+          <div class="reposition-stage is-cover" id="cover-reposition-stage" tabindex="0" aria-label="Zone de repositionnement de la bannière. Glissez ou utilisez les flèches.">
+            <img id="cover-reposition-img" alt="Aperçu bannière" />
+            <span class="reposition-hint">Glisser l’image vers la position souhaitée</span>
+          </div>
+          <div class="reposition-controls">
+            <input type="file" id="edit-cover-file" accept="image/*" hidden />
+            <button type="button" class="small-btn" id="edit-cover-upload-btn">Importer couverture</button>
+            <button type="button" class="small-btn" id="edit-cover-preset-btn">Studio</button>
+            <button type="button" class="small-btn" id="cover-reset-pos-btn">Centrer</button>
+          </div>
+          <label class="zoom-row">
+            <span>Zoom</span>
+            <input type="range" id="cover-zoom-input" min="1" max="2.4" step="0.05" value="1" />
+          </label>
+          <span class="coords-note" id="cover-coords-label">Position : 50% · 50%</span>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="edit-cancel-btn">Annuler</button>
+        <button type="submit" class="btn-primary">Enregistrer</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Modale Certification -->
+<div class="modal-backdrop" id="cert-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+  <div class="modal-card" style="width:min(420px,100%)">
+    <div class="modal-head">
+      <h2 id="cert-modal-title">Obtenir la certification</h2>
+      <button type="button" class="modal-close" id="cert-close-btn" aria-label="Fermer">✕</button>
+    </div>
+    <p id="cert-status-desc" style="margin:0;font-size:14px;line-height:1.5">
+      Activez le badge de certification officielle sur votre profil Rayane Web Studio.
+    </p>
+    <div class="modal-actions">
+      <button type="button" class="btn-primary" id="cert-confirm-btn">Activer la certification</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

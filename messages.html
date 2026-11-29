@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rayane Web Studio — Messages</title>
+<meta name="description" content="Messagerie directe Rayane Web Studio." />
+<meta property="og:title" content="Rayane Web Studio — Messages" />
+<meta property="og:description" content="Messagerie directe Rayane Web Studio." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet" />
+<style>:root{--bg:#e2dfdf;--grey:#b4b4b4;--line:#b4b4b4;--line-2:#b9b7b7;--line-soft:#b4b4b48c;--pill:#c9c8c8;--card:#cac2c2;--media:#8f8b8b;--ink:#000;--rail:80px;--panel:188px;--left:112px;--right:44px;--ease:cubic-bezier(.22,1,.36,1);--shrink-dur:.55s}*{box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--bg);min-height:100vh;color:var(--ink);margin:0;font-family:DM Sans,system-ui,sans-serif}a{color:inherit;text-decoration:none}button,input{font-family:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}[hidden]{display:none!important}svg.i{fill:none;width:100%;height:100%;stroke:var(--ink);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}.top{height:106px;margin:0 var(--right) 0 var(--left);position:relative}.me{left:calc(17px - var(--left));align-items:center;gap:5px;display:flex;position:absolute;top:20px}.me-av{background:var(--grey);border-radius:50%;flex:none;width:44px;height:44px;overflow:hidden}.me-av img{object-fit:cover;width:100%;height:100%;display:block}.me-name{background:var(--pill);white-space:nowrap;text-overflow:ellipsis;border-radius:10px;align-items:center;min-width:140px;max-width:46vw;height:30px;padding:0 13px;font-size:14px;font-weight:500;display:flex;overflow:hidden}.search{background:var(--grey);width:42px;height:36px;transition:width .55s var(--ease);border-radius:8px;justify-content:flex-end;align-items:center;display:flex;position:absolute;top:24px;right:0;overflow:hidden}.search.open{width:min(220px,60vw)}.search input{width:0;min-width:0;height:100%;font:inherit;color:var(--ink);visibility:hidden;opacity:0;background:0 0;border:0;flex:none;padding:0;font-size:15px;transition:opacity .3s .12s}.search input::placeholder{color:var(--ink);opacity:1}.search.open input{visibility:visible;opacity:1;flex:1;width:auto;padding:0 4px 0 14px}.search input:focus-visible{outline:0}.search button{cursor:pointer;background:0 0;border:0;flex:none;width:42px;height:36px;padding:7px 10px}.rail-line{z-index:31;left:calc(var(--rail) - 3px);background:var(--line);pointer-events:none;width:3px;transition:left .45s var(--ease);position:fixed;top:130px;bottom:0}body.menu-open .rail-line{left:calc(var(--panel) - 3px)}.rail{z-index:30;width:var(--rail);position:fixed;top:130px;left:0}.rail-panel{width:calc(var(--rail) - 3px);pointer-events:none;transition:width .45s var(--ease),background-color 0s linear .45s;padding:23px 0 10px;overflow:hidden}.rail-panel a[data-direct=true]{pointer-events:auto}.rail.open .rail-panel{width:var(--panel);background-color:var(--bg);pointer-events:auto;transition-delay:0s}.rail a{height:40px;padding-left:calc((var(--rail) - 3px - 26px) / 2);white-space:nowrap;align-items:center;gap:12px;display:flex}.rail a .ic{width:26px;height:26px;transition:transform .35s var(--ease);flex:none}.rail a:hover .ic,.rail a:focus-visible .ic,.rail a[aria-current=page] .ic{transform:scale(1.08)}.rail a span:not(.ic){opacity:0;transition:opacity .2s ease,transform .3s var(--ease);font-size:16px;font-weight:500;transform:translate(-12px)}.rail.open a span:not(.ic){opacity:1;transition:opacity .35s ease calc(var(--i)*45ms + .12s),transform .45s var(--ease) calc(var(--i)*45ms + .12s);transform:none}main{margin:0 var(--right) 0 var(--left);transition:margin-left .45s var(--ease);padding-bottom:28px}body.menu-open main{margin-left:max(var(--left),calc(var(--panel) + 8px))}.top-rule{background:var(--line);height:2.5px;margin-top:-14px}.msg-head{justify-content:space-between;align-items:center;gap:12px;margin:18px 0;display:flex}.msg-title{letter-spacing:.02em;text-transform:uppercase;margin:0;font-size:24px;font-weight:700;line-height:1.1}.new-chat-btn{height:32px;color:var(--ink);cursor:pointer;white-space:nowrap;transition:background-color .15s ease,transform .16s var(--ease);background:#fff;border:1.5px solid #0000002e;border-radius:999px;align-items:center;gap:6px;padding:0 14px;font-size:12.5px;font-weight:700;display:inline-flex}.new-chat-btn:hover{background:#fafafa;transform:translateY(-1px)}.contacts-empty-wrap{flex-direction:column;gap:12px;padding:4px 0;display:flex}.contact-ghost{opacity:.45;align-items:center;gap:10px;display:flex}.contact-ghost-av{background:var(--pill);border-radius:50%;flex:none;width:28px;height:28px}.contact-ghost-pill{background:var(--pill);border-radius:999px;flex:1;height:22px}.contacts-empty-hint{color:#0000009e;margin:4px 0 0;font-size:12.5px;line-height:1.45}.directory-modal{z-index:55;background:#00000061;place-items:center;padding:20px;display:grid;position:fixed;inset:0}.directory-card{border:1.5px solid var(--line);background:#ebe9e9;border-radius:16px;flex-direction:column;gap:12px;width:min(420px,100%);max-height:80vh;padding:20px;display:flex;box-shadow:0 18px 40px #00000024}.directory-top{justify-content:space-between;align-items:center;gap:10px;display:flex}.directory-top h2{margin:0;font-size:16px;font-weight:700}.directory-close{background:var(--pill);width:30px;height:30px;color:var(--ink);cursor:pointer;border:0;border-radius:50%;font-size:14px;font-weight:700}.directory-filter{background:var(--pill);width:100%;height:36px;color:var(--ink);border:0;border-radius:999px;padding:0 14px;font-size:13.5px}.directory-list{flex-direction:column;gap:8px;max-height:46vh;padding-right:2px;display:flex;overflow-y:auto}.directory-item{background:var(--card);cursor:pointer;text-align:left;width:100%;color:var(--ink);border:0;border-radius:10px;align-items:center;gap:10px;padding:8px 12px;transition:background-color .15s;display:flex}.directory-item:hover{background:#beb6b6}.directory-empty{color:#000000a8;margin:6px 0;font-size:13px;line-height:1.5}.msg-workspace{align-items:stretch;min-height:calc(100vh - 185px);display:flex;position:relative}.contacts-sidebar{border-right:2.5px solid var(--line);width:clamp(188px,21vw,236px);transition:width var(--shrink-dur) var(--ease), padding-right var(--shrink-dur) var(--ease), gap var(--shrink-dur) var(--ease);will-change:width;flex-direction:column;flex:none;gap:14px;padding:4px 20px 16px 0;display:flex}.msg-workspace[data-compact=true] .contacts-sidebar{gap:11px;width:82px;padding-right:14px}.contact-item{cursor:pointer;text-align:left;width:100%;color:var(--ink);transition:gap var(--shrink-dur) var(--ease),padding var(--shrink-dur) var(--ease),opacity .3s ease;background:0 0;border:0;border-radius:10px;align-items:center;gap:10px;padding:3px 0;display:flex;position:relative}.msg-workspace[data-compact=true] .contact-item{gap:6px;padding:1px 0}.contact-av{background:var(--grey);width:28px;height:28px;transition:width var(--shrink-dur) var(--ease), height var(--shrink-dur) var(--ease), opacity var(--shrink-dur) var(--ease), transform .2s var(--ease);border-radius:50%;flex:none;position:relative;overflow:hidden}.contact-av img{object-fit:cover;width:100%;height:100%;display:block}.msg-workspace[data-compact=true] .contact-av{opacity:.35;width:11px;height:11px}.msg-workspace[data-compact=true] .contact-item.is-active .contact-av,.msg-workspace[data-compact=true] .contact-item:hover .contact-av,.msg-workspace[data-compact=true] .contact-item:focus-visible .contact-av{opacity:.95;transform:scale(1.1)}.contact-pill{background:var(--pill);min-width:0;height:22px;transition:height var(--shrink-dur) var(--ease), padding var(--shrink-dur) var(--ease), background-color .25s ease, opacity var(--shrink-dur) var(--ease);border-radius:999px;flex:auto;justify-content:space-between;align-items:center;gap:6px;padding:0 11px;display:flex;overflow:hidden}.contact-item:hover .contact-pill{background:#bebdbd}.contact-item.is-active .contact-pill{background:#b4b4b4}.msg-workspace[data-compact=true] .contact-pill{opacity:.42;height:8px;padding:0}.msg-workspace[data-compact=true] .contact-item.is-active .contact-pill,.msg-workspace[data-compact=true] .contact-item:hover .contact-pill,.msg-workspace[data-compact=true] .contact-item:focus-visible .contact-pill{opacity:.9}.contact-name{white-space:nowrap;text-overflow:ellipsis;opacity:1;font-size:13px;font-weight:500;transition:opacity .22s;overflow:hidden}.msg-workspace[data-compact=true] .contact-name,.msg-workspace[data-compact=true] .contact-unread{opacity:0;pointer-events:none}.contact-unread{color:#fff;font-variant-numeric:tabular-nums;background:#000;border-radius:999px;flex:none;justify-content:center;align-items:center;min-width:16px;height:16px;padding:0 5px;font-size:10px;font-weight:700;transition:opacity .2s;display:inline-flex}.msg-workspace[data-compact=true] .contact-item:after{content:attr(data-name);color:#fff;white-space:nowrap;opacity:0;pointer-events:none;z-index:20;transition:opacity .15s ease,transform .15s var(--ease);background:#111;border-radius:8px;padding:4px 10px;font-size:12px;font-weight:500;position:absolute;top:50%;left:calc(100% + 10px);transform:translateY(-50%)translate(-4px)}.msg-workspace[data-compact=true] .contact-item:hover:after,.msg-workspace[data-compact=true] .contact-item:focus-visible:after{opacity:1;transform:translateY(-50%)translate(0)}.contacts-empty{color:#0000009e;padding:8px 0;font-size:13px}.chat-pane{min-width:0;transition:padding-left var(--shrink-dur) var(--ease);flex-direction:column;flex:auto;padding-left:24px;display:flex}.chat-empty-state{text-align:center;color:#00000085;flex-direction:column;flex:1;justify-content:center;align-items:center;gap:6px;padding:32px 20px;font-size:14px;display:flex}.chat-active{opacity:1;min-height:0;animation:chatFadeIn .38s var(--ease);flex-direction:column;flex:1;display:flex}@keyframes chatFadeIn{0%{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.chat-header{align-items:center;gap:10px;padding:2px 0 14px;display:flex}.chat-peer-av{background:var(--grey);border-radius:50%;flex:none;width:40px;height:40px;overflow:hidden}.chat-peer-av img{object-fit:cover;width:100%;height:100%;display:block}.chat-peer-pill{background:var(--pill);white-space:nowrap;text-overflow:ellipsis;border-radius:999px;flex:none;align-items:center;min-width:136px;max-width:260px;height:26px;padding:0 14px;font-size:13.5px;font-weight:600;display:inline-flex;overflow:hidden}.chat-header-line{background:var(--line);flex:auto;min-width:24px;height:2.5px}.chat-expand-btn{height:28px;color:var(--ink);cursor:pointer;white-space:nowrap;background:#ffffffb8;border:1px solid #00000029;border-radius:999px;flex:none;padding:0 10px;font-size:12px;font-weight:600;transition:background-color .15s}.chat-expand-btn:hover{background:#fff}.chat-thread{flex-direction:column;flex:auto;gap:12px;min-height:240px;max-height:calc(100vh - 335px);padding:14px 4px 18px;display:flex;overflow-y:auto}.msg-row{flex-direction:column;gap:4px;max-width:min(74%,520px);display:flex}.msg-row.is-me{align-self:flex-end;align-items:flex-end}.msg-row.is-them{align-self:flex-start;align-items:flex-start}.msg-bubble{word-break:break-word;border-radius:16px;padding:10px 14px;font-size:14px;line-height:1.45}.msg-row.is-them .msg-bubble{background:var(--card);color:var(--ink);border-bottom-left-radius:4px}.msg-row.is-me .msg-bubble{color:#fff;background:#141414;border-bottom-right-radius:4px}.msg-bubble.is-like{padding:2px 4px;font-size:30px;line-height:1;background:0 0!important}.msg-bubble.is-media{border-radius:14px;padding:6px;overflow:hidden}.msg-media-img{object-fit:cover;cursor:zoom-in;border-radius:10px;max-width:min(280px,62vw);max-height:220px;display:block}.msg-media-vid{border-radius:10px;max-width:min(300px,64vw);max-height:220px;display:block}.msg-media-audio{width:min(240px,58vw);height:36px;display:block}.msg-time{color:#0000008c;font-variant-numeric:tabular-nums;padding:0 4px;font-size:11px}.composer-notice{background:#ffffffd9;border:1px solid #00000024;border-radius:999px;justify-content:space-between;align-self:flex-end;align-items:center;gap:10px;margin-bottom:8px;padding:7px 14px;font-size:12.5px;font-weight:600;display:flex}.composer-notice button{cursor:pointer;border:0;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700}.rec-stop-btn{color:#fff;background:#000}.rec-cancel-btn{background:var(--pill);color:#000}.chat-composer{justify-content:flex-end;align-items:center;gap:10px;margin-top:auto;padding-top:10px;display:flex}.comp-icon-btn{width:32px;height:32px;color:var(--ink);cursor:pointer;transition:transform .16s var(--ease),background-color .15s ease;background:0 0;border:0;border-radius:50%;flex:none;place-items:center;padding:4px;display:grid}.comp-icon-btn:hover{background:#00000012;transform:scale(1.08)}.comp-icon-btn.is-recording{color:#b91c1c;background:#fee2e2}.comp-icon-btn svg{width:22px;height:22px;display:block}.composer-input{width:clamp(170px,24vw,290px);height:32px;color:var(--ink);transition:background-color .15s ease,width .25s var(--ease);background:#bfb7b7;border:0;border-radius:999px;padding:0 15px;font-size:13.5px;font-weight:500}.composer-input::placeholder{color:#0000008c}.composer-input:focus{background:#c9c2c2}.composer-input:focus-visible{outline-offset:1px;outline:1.5px solid #0009}.send-btn{color:#fff;cursor:pointer;width:30px;height:30px;transition:transform .16s var(--ease),background-color .15s ease;background:#000;border:0;border-radius:50%;flex:none;place-items:center;display:grid}.send-btn:hover{background:#222;transform:scale(1.08)}.send-btn svg{fill:currentColor;width:15px;height:15px;transform:translate(-.5px)}.lightbox{z-index:60;background:#000000c7;place-items:center;padding:24px;display:grid;position:fixed;inset:0}.lightbox img{object-fit:contain;background:#fff;border-radius:12px;max-width:92vw;max-height:86vh}.lightbox-close{color:#000;cursor:pointer;background:#fff;border:0;border-radius:50%;width:40px;height:40px;font-size:18px;font-weight:700;position:fixed;top:20px;right:24px}@media (width<=760px){:root{--rail:56px;--left:72px;--right:16px;--panel:176px}.me{left:calc(9px - var(--left));top:24px}.me-av{width:36px;height:36px}.me-name{min-width:0;height:26px;font-size:13px}.top{height:90px}.rail,.rail-line{top:90px}.rail a .ic{width:24px;height:24px}.rail a{padding-left:calc((var(--rail) - 3px - 24px) / 2)}.contacts-sidebar{width:155px;padding-right:12px}.msg-workspace[data-compact=true] .contacts-sidebar{width:54px;padding-right:8px}.chat-pane{padding-left:10px}.chat-header{gap:6px;padding:2px 0 10px}.chat-peer-av{width:30px;height:30px}.chat-peer-pill{flex:0 auto;min-width:0;max-width:112px;height:24px;padding:0 10px;font-size:12.5px}.chat-header-line{flex:8px;min-width:8px}.chat-expand-btn{height:24px;padding:0 8px;font-size:11px}.msg-row{max-width:88%}.chat-composer{flex-wrap:wrap;gap:6px}.composer-input{flex:130px;width:auto;min-width:0}.chat-thread{max-height:calc(100vh - 320px)}}@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation-duration:.01ms!important}}</style>
+  <script type="module" crossorigin src="/assets/messages-CD7qiElj.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/firebase-client-DxWiqd__.js">
+  <link rel="modulepreload" crossorigin href="/assets/profile-logic-Zg8y8Cim.js">
+  <link rel="modulepreload" crossorigin href="/assets/extensions-store-COSt-BRI.js">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3.2"/><path d="M5.8 19.3c1.3-2.6 3.6-3.8 6.2-3.8s4.9 1.2 6.2 3.8"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.3A8 8 0 1 1 20.5 11.5z"/><path d="M8.5 11.5h.01M12.5 11.5h.01M16.5 11.5h.01"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-mega" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/><path d="M22 3.5l-1.5 1M22 8.5l-1.5-.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m21 21-5.6-5.6" stroke-width="2.2"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 8v8M8 12h8"/></symbol>
+  <symbol id="i-cloud-dl" viewBox="0 0 24 24">
+    <path d="M6.5 18.5h11a4.2 4.2 0 0 0 .8-8.3A5.8 5.8 0 0 0 7 8.4a4.5 4.5 0 0 0-.5 10.1z" fill="#1d85b8" stroke="#156791" stroke-width="1.2"/>
+    <path d="M12 10.5v5.8M9.5 14l2.5 2.5 2.5-2.5" stroke="#ffffff" stroke-width="2"/>
+  </symbol>
+  <symbol id="i-session" viewBox="0 0 24 24">
+    <rect x="3" y="5" width="16" height="11" rx="1.6"/>
+    <path d="M1.5 18.5h19"/>
+    <circle cx="18.5" cy="12.5" r="3.2" fill="#e2dfdf"/>
+    <path d="M18.5 11.4a1 1 0 1 0 0 .01M16.8 14.3c.4-.8 1-.1 1.7-.1s1.3-.7 1.7.1"/>
+  </symbol>
+</svg>
+
+<header class="top">
+  <a class="me" id="me" href="profil.html" aria-label="Profil">
+    <span class="me-av" id="me-av"></span><span class="me-name" id="me-name">User name</span>
+  </a>
+  <div class="search" id="search">
+    <input id="q" type="search" placeholder="Rechercher un contact" autocomplete="off" aria-label="Rechercher un contact" tabindex="-1" />
+    <button type="button" id="search-btn" aria-expanded="false" aria-label="Ouvrir la recherche"><svg class="i"><use href="#i-search"/></svg></button>
+  </div>
+</header>
+
+<div class="rail-line" aria-hidden="true"></div>
+<nav class="rail" id="rail" aria-label="Fonctionnalités">
+<div class="rail-panel">
+  <a href="profil.html" id="rail-profile" data-direct="true" style="--i:0"><span class="ic"><svg class="i"><use href="#i-user"/></svg></span><span>Profil</span></a>
+  <a href="messages.html" data-direct="true" aria-current="page" style="--i:1"><span class="ic"><svg class="i"><use href="#i-chat"/></svg></span><span>Messages</span></a>
+  <a href="parrametre.html" data-direct="true" style="--i:2"><span class="ic"><svg class="i"><use href="#i-gear"/></svg></span><span>Paramètres</span></a>
+  <a href="annonces.html" data-direct="true" style="--i:3"><span class="ic"><svg class="i"><use href="#i-mega"/></svg></span><span>Annonces</span></a>
+  <a href="recherche.html" data-direct="true" style="--i:4"><span class="ic"><svg class="i"><use href="#i-search"/></svg></span><span>Recherche</span></a>
+  <a href="publications.html" data-direct="true" style="--i:5" title="Ajouter une publication" aria-label="Ajouter une publication"><span class="ic"><svg class="i"><use href="#i-plus"/></svg></span><span>Publier</span></a>
+  <a href="extensions.html" data-direct="true" style="--i:6" title="Extensions &amp; Téléchargements" aria-label="Extensions"><span class="ic"><svg class="i"><use href="#i-cloud-dl"/></svg></span><span>Extensions</span></a>
+  <a href="session-interactive.html" data-direct="true" style="--i:7" title="Session Interactive" aria-label="Session Interactive"><span class="ic"><svg class="i"><use href="#i-session"/></svg></span><span>Session Interactive</span></a>
+</div>
+</nav>
+
+<main>
+  <div class="top-rule" aria-hidden="true"></div>
+
+  <div class="msg-head">
+    <h1 class="msg-title">MESSAGES</h1>
+    <button type="button" class="new-chat-btn" id="open-directory-btn" aria-label="Démarrer une nouvelle conversation">+ Nouvelle discussion</button>
+  </div>
+
+  <section class="msg-workspace" id="msg-workspace" data-compact="false" data-testid="messages-workspace" aria-label="Messagerie">
+    <aside class="contacts-sidebar" id="contacts-sidebar" data-testid="contacts-sidebar" aria-label="Utilisateurs contactés"></aside>
+
+    <section class="chat-pane" id="chat-pane" aria-label="Conversation active">
+      <div class="chat-empty-state" id="chat-empty-state" data-testid="chat-empty-state">
+        <span id="chat-empty-label">Aucune conversation active pour le moment.</span>
+        <button type="button" class="new-chat-btn" id="empty-new-chat-btn" style="margin-top:8px">Contacter un utilisateur connecté</button>
+      </div>
+
+      <div class="chat-active" id="chat-active" data-testid="chat-active" hidden>
+        <div class="chat-header">
+          <span class="chat-peer-av" id="chat-peer-av"></span>
+          <span class="chat-peer-pill" id="chat-peer-name">Utilisateur</span>
+          <span class="chat-header-line" aria-hidden="true"></span>
+          <button type="button" class="chat-expand-btn" id="chat-expand-btn" aria-label="Afficher toute la liste des contacts" title="Afficher la liste complète">Contacts</button>
+        </div>
+
+        <div class="chat-thread" id="chat-thread" role="log" aria-live="polite" aria-label="Historique des messages"></div>
+
+        <div class="composer-notice" id="composer-notice" hidden>
+          <span id="composer-notice-text">Enregistrement audio...</span>
+          <div style="display:flex;gap:6px">
+            <button type="button" class="rec-cancel-btn" id="rec-cancel-btn">Annuler</button>
+            <button type="button" class="rec-stop-btn" id="rec-stop-btn">Envoyer</button>
+          </div>
+        </div>
+
+        <form class="chat-composer" id="chat-composer" aria-label="Envoyer un message">
+          <input type="file" id="file-photo" accept="image/*" hidden />
+          <input type="file" id="file-video" accept="video/mp4,video/webm,video/quicktime,video/*" hidden />
+
+          <button type="button" class="comp-icon-btn" id="btn-like" aria-label="Envoyer un J'aime" title="J'aime">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L13.17 1 7.59 6.59C7.22 6.95 7 7.45 7 8v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-1z"/>
+            </svg>
+          </button>
+
+          <button type="button" class="comp-icon-btn" id="btn-mic" aria-label="Enregistrer un message vocal" title="Message vocal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="2" width="6" height="12" rx="3"/>
+              <path d="M5 10a7 7 0 0 0 14 0"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+            </svg>
+          </button>
+
+          <button type="button" class="comp-icon-btn" id="btn-video" aria-label="Envoyer une vidéo" title="Envoyer une vidéo">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" fill="currentColor"/>
+              <polygon points="10,8 16,12 10,16" fill="#e2dfdf"/>
+            </svg>
+          </button>
+
+          <button type="button" class="comp-icon-btn" id="btn-photo" aria-label="Envoyer une photo" title="Envoyer une photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+              <circle cx="12" cy="13" r="4"/>
+            </svg>
+          </button>
+
+          <input type="text" class="composer-input" id="composer-input" placeholder="Écrire un message..." autocomplete="off" aria-label="Écrire un message" />
+
+          <button type="submit" class="send-btn" id="btn-send" aria-label="Envoyer le message" title="Envoyer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </section>
+</main>
+
+<div class="directory-modal" id="directory-modal" hidden role="dialog" aria-modal="true" aria-labelledby="directory-title">
+  <div class="directory-card">
+    <div class="directory-top">
+      <h2 id="directory-title">Nouvelle discussion</h2>
+      <button type="button" class="directory-close" id="directory-close-btn" aria-label="Fermer">✕</button>
+    </div>
+    <input type="search" class="directory-filter" id="directory-filter" placeholder="Rechercher un membre inscrit..." aria-label="Rechercher un membre inscrit" />
+    <div class="directory-list" id="directory-list"></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-label="Aperçu de l'image">
+  <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fermer l'aperçu">✕</button>
+  <img id="lightbox-img" src="" alt="Image en plein écran" />
+</div>
+
+</body>
+</html>
